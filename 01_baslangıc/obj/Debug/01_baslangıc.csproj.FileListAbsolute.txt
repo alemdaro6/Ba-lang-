@@ -1,0 +1,8 @@
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\bin\Debug\01_baslangıc.exe.config
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\bin\Debug\01_baslangıc.exe
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\bin\Debug\01_baslangıc.pdb
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\obj\Debug\01_baslangıc.csproj.AssemblyReference.cache
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\obj\Debug\01_baslangıc.csproj.CoreCompileInputs.cache
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\obj\Debug\01_baslangıc.exe
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\obj\Debug\01_baslangıc.pdb
+C:\Users\alemd\source\repos\eğitim kampi\01_baslangıc\obj\Debug\01_baslangıc.exe.config
